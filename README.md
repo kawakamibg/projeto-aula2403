@@ -12,3 +12,5 @@ Git.
 - style.css
 
 - script.js
+
+#Edições no Readme para atualizar a branch
